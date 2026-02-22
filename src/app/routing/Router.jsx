@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react'
 import { BASE_URL } from '@/shared/constanst'
 
 const getCurrentPath = () => {
-  const pathName = window.location.pathname
+  const pathname = window.location.pathname
 
-  return pathName.startsWith(BASE_URL)
-    ? pathName.slice(BASE_URL.length - 1) || '/'
-    : pathName
+  return pathname.startsWith(BASE_URL)
+    ? pathname.slice(BASE_URL.length - 1) || '/'
+    : pathname
 }
 
 const matchPath = (path, route) => {
