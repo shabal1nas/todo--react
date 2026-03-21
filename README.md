@@ -1,12 +1,104 @@
-# React + Vite
+# ToDo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single-page application built with **React** and **Vite**, focused on **state management, component architecture, and user interaction logic**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- add, delete and toggle tasks
+- task state management
+- component-based architecture
+- separation of logic and UI
+- responsive interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## About
+
+This project represents a **React SPA** designed to practice building interactive user interfaces and managing application state.
+
+The application is structured using reusable components and a clear separation between logic and presentation.
+
+During development, special attention was given to:
+- improving component structure
+- refining naming for better code readability
+- separating concerns between state and UI
+
+---
+
+## Tech Stack
+
+- React (hooks, state management)
+- JavaScript (ES6+)
+- Vite
+- CSS
+
+---
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## Build
+
+```bash
+npm run build
+```
+
+---
+
+## Preview
+
+```bash
+npm run preview
+```
+
+---
+
+## Live Demo
+
+[Open the app](https://shabal1nas.github.io/todo--react/)
+
+---
+
+## Author
+
+Built to practice **React fundamentals, component design, and state management**.
+
+---
+
+## 🇷🇺 О проекте (на русском)
+
+SPA-приложение для управления задачами, реализованное с использованием **React** и **Vite**.
+
+---
+
+### Реализовано:
+
+- добавление и удаление задач
+- изменение состояния задач
+- компонентная структура приложения
+- разделение логики и UI
+
+---
+
+### Особенности:
+
+- использован подход с разделением состояния и представления
+- улучшена структура компонентов
+- переработан нейминг для повышения читаемости кода
+
+---
+
+### Цель проекта:
+
+- изучение основ React
+- работа с компонентной архитектурой
+- управление состоянием приложения
+- практика построения SPA
